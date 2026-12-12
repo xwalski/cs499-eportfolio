@@ -1,7 +1,25 @@
 # cs499-eportfolio
 
-<object data="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneTwo.pdf" type="application/pdf" width="100%" height="800px">
+<iframe
+    src="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneTwo.pdf"
+    width="100%"
+    height="600px"
+    loading="lazy"
+    title="Artifact One Narrative"
+></iframe>
 
-<object data="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneThree.pdf" type="application/pdf" width="100%" height="800px">
+<iframe
+    src="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneThree.pdf"
+    width="100%"
+    height="600px"
+    loading="lazy"
+    title="Artifact One Narrative"
+></iframe>
 
-<object data="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneFour.pdf" type="application/pdf" width="100%" height="800px"> </object>
+<iframe
+    src="xwalski.github.io/cs499-eportfolio/XavierWalski_CS499-MilestoneFour.pdf"
+    width="100%"
+    height="600px"
+    loading="lazy"
+    title="Artifact One Narrative"
+></iframe>
