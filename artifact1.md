@@ -23,23 +23,20 @@
 </div>
 
 <div id="panel1" class="tab-panel active">
-  ## Artifact Narrative
-      <embed
-        src="./ArtifactNarratives/XavierWalski_CS499-MilestoneTwo.pdf"
-        type="application/pdf"
-        width="100%"
-        height="800px"
-     />
+    <embed
+      src="./ArtifactNarratives/XavierWalski_CS499-MilestoneTwo.pdf"
+      type="application/pdf"
+      width="100%"
+      height="800px"
+    />
 </div>
 
 <div id="panel2" class="tab-panel">
-  ## Original Artifact
-      <script src="https://gist.github.com/xwalski/b68d9b6ec26d9d00d417d96da05a1a65.js"></script>
+    <script src="https://gist.github.com/xwalski/b68d9b6ec26d9d00d417d96da05a1a65.js"></script>
 </div>
 
 <div id="panel3" class="tab-panel">
-  ## Enhanced Artifact
-      <script src="https://gist.github.com/xwalski/818afb96072151ef7e6a325e0cb76b4d.js"></script>
+    <script src="https://gist.github.com/xwalski/818afb96072151ef7e6a325e0cb76b4d.js"></script>
 </div>
 
 <script>
