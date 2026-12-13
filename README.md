@@ -1,21 +1,7 @@
-<embed
-    src="./ArtifactNarratives/XavierWalski_CS499-MilestoneTwo.pdf"
-    type="application/pdf"
-    width="100%"
-    height="800px"
-  />
-  
-<embed
-    src="./ArtifactNarratives/XavierWalski_CS499-MilestoneThree.pdf"
-    type="application/pdf"
-    width="100%"
-    height="800px"
-  />
+# Xavier Walski E-Portfolio
 
-<embed
-    src="./ArtifactNarratives/XavierWalski_CS499-MilestoneFour.pdf"
-    type="application/pdf"
-    width="100%"
-    height="800px"
-  />
 
+Follow these links to see each artifact and accompanying narrative:
+[Artifact 1](https://xwalski.github.io/cs499-eportfolio/artifact1.html)
+[Artifact 2](https://xwalski.github.io/cs499-eportfolio/artifact2.html)
+[Artifact 3](https://xwalski.github.io/cs499-eportfolio/artifact3.html)
