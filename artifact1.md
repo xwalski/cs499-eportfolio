@@ -1,18 +1,3 @@
-## Artifact Narrative
-
-<embed
-      src="./ArtifactNarratives/XavierWalski_CS499-MilestoneTwo.pdf"
-      type="application/pdf"
-      width="100%"
-      height="800px"
-   />
-
-## Original Artifact
-<script src="https://gist.github.com/xwalski/b68d9b6ec26d9d00d417d96da05a1a65.js"></script>
-
-## Enhanced Artifact
-<script src="https://gist.github.com/xwalski/818afb96072151ef7e6a325e0cb76b4d.js"></script>
-
 <style>
   .tab-buttons button { padding: 8px 16px; cursor: pointer; }
   .tab-buttons button.active { font-weight: bold; background: #ddd; }
@@ -36,3 +21,19 @@
     evt.currentTarget.classList.add('active');
   }
 </script>
+
+
+## Artifact Narrative
+
+<embed
+      src="./ArtifactNarratives/XavierWalski_CS499-MilestoneTwo.pdf"
+      type="application/pdf"
+      width="100%"
+      height="800px"
+   />
+
+## Original Artifact
+<script src="https://gist.github.com/xwalski/b68d9b6ec26d9d00d417d96da05a1a65.js"></script>
+
+## Enhanced Artifact
+<script src="https://gist.github.com/xwalski/818afb96072151ef7e6a325e0cb76b4d.js"></script>
