@@ -1,6 +1,11 @@
 # Xavier Walski E-Portfolio
 
-Placeholder for Self-Assessment
+<embed
+  src="./XavierWalski_CS499-SelfAssessment.pdf"
+  type="application/pdf"
+  width="100%"
+  height="800px"
+/>
 
 
 Follow these links to see each artifact and accompanying narrative:<br>
