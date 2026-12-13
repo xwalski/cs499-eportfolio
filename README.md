@@ -1,5 +1,3 @@
-# cs499-eportfolio
-
 <style>
   .tab-buttons {
     display: flex;
