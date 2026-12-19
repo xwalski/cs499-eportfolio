@@ -38,7 +38,7 @@
 </div>
 
 <div id="panel3" class="tab-panel">
-    <script src="https://gist.github.com/xwalski/9f8b1e903ed05d15941d993cb78f78ec.js"></script>
+    <script src="https://gist.github.com/xwalski/7f3e00ff7025657a597099ffb6fd6a76.js"></script>
 </div>
 
 <script>
